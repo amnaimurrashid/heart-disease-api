@@ -17,11 +17,11 @@ A FastAPI-based REST API for predicting heart disease risk, built with Pydantic,
 ## Quick Test (`curl`)
 
 ```bash
-curl -X GET "https://heart-disease-api-e18l.onrender.com/health"
+curl -X GET "[https://heart-disease-api-e18l.onrender.com/health](https://heart-disease-api-e18l.onrender.com/health)"
 
-curl -X GET "https://heart-disease-api-e18l.onrender.com/info"
+curl -X GET "[https://heart-disease-api-e18l.onrender.com/info](https://heart-disease-api-e18l.onrender.com/info)"
 
-curl -X POST "https://heart-disease-api-e18l.onrender.com/predict" \
+curl -X POST "[https://heart-disease-api-e18l.onrender.com/predict](https://heart-disease-api-e18l.onrender.com/predict)" \
   -H "Content-Type: application/json" \
   -d '{
     "age": 58,
@@ -38,3 +38,19 @@ curl -X POST "https://heart-disease-api-e18l.onrender.com/predict" \
     "ca": 0,
     "thal": 2
   }'
+```
+
+## Run Locally with Docker
+
+```bash
+git clone [https://github.com/amnaimurrashid/heart-disease-api.git](https://github.com/amnaimurrashid/heart-disease-api.git)
+cd heart-disease-api
+docker-compose up --build
+```
+
+Once running, open Swagger UI at `http://localhost:8000/docs`.
+
+## Deployment Notes
+
+- On Render's free tier, idle instances may spin down and take around 50 seconds to respond on the first request.
+- If the live link is temporarily sleeping when checked, you can verify the full API locally using the Docker command above.
