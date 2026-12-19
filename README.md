@@ -17,11 +17,11 @@ A FastAPI-based REST API for predicting heart disease risk, built with Pydantic,
 ## Quick Test (`curl`)
 
 ```bash
-curl -X GET "[https://heart-disease-api-e18l.onrender.com/health](https://heart-disease-api-e18l.onrender.com/health)"
+curl -X GET "https://heart-disease-api-e18l.onrender.com/health"
 
-curl -X GET "[https://heart-disease-api-e18l.onrender.com/info](https://heart-disease-api-e18l.onrender.com/info)"
+curl -X GET "https://heart-disease-api-e18l.onrender.com/info"
 
-curl -X POST "[https://heart-disease-api-e18l.onrender.com/predict](https://heart-disease-api-e18l.onrender.com/predict)" \
+curl -X POST "https://heart-disease-api-e18l.onrender.com/predict" \
   -H "Content-Type: application/json" \
   -d '{
     "age": 58,
@@ -43,7 +43,7 @@ curl -X POST "[https://heart-disease-api-e18l.onrender.com/predict](https://hear
 ## Run Locally with Docker
 
 ```bash
-git clone [https://github.com/amnaimurrashid/heart-disease-api.git](https://github.com/amnaimurrashid/heart-disease-api.git)
+git clone https://github.com/amnaimurrashid/heart-disease-api.git
 cd heart-disease-api
 docker-compose up --build
 ```
