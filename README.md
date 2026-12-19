@@ -25,3 +25,16 @@ curl -X POST "[https://heart-disease-api-e18l.onrender.com/predict](https://hear
   -H "Content-Type: application/json" \
   -d '{
     "age": 58,
+    "sex": 1,
+    "cp": 2,
+    "trestbps": 130,
+    "chol": 240,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 150,
+    "exang": 0,
+    "oldpeak": 1.2,
+    "slope": 1,
+    "ca": 0,
+    "thal": 2
+  }'
